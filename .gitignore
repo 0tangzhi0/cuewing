@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.codex-cover-requests/
+
+/验收记录.md
+.env
+.env.*
+build/
+dist/
+*.zip
